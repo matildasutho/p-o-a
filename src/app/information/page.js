@@ -1,3 +1,9 @@
+export const metadata = {
+  title: "Information P-O-A",
+  description:
+    "We work closely with museums, galleries, arts organisations, publishers and independent creative practitioners.",
+};
+
 export default function Information() {
   return (
     <div className="information">

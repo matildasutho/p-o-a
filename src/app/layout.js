@@ -13,9 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "P-O-A design studio",
-  description:
-    "P-O-A is a collaborative practice and design studio based in Naarm Melbourne. The studio brings together three distinct sensibilities through a shared commitment to typographic thinking, research driven methodologies and a belief in design as a form of cultural practice.",
+  title: "P-O-A",
+  description: "P-O-A is a research-led design studio.",
 };
 
 export default function RootLayout({ children }) {
