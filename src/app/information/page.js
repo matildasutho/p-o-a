@@ -8,7 +8,7 @@ export default function Information() {
   return (
     <div className="information">
       <div>
-        Email us <a href="mailto:hihi@p-o-a.xyz">hihi@p-o-a.xyz</a>
+        Email us <a href="mailto:tana@p-o-a.xyz">tana@p-o-a.xyz</a>
         <br />
         <br />
         P-O-A is a collaborative practice and design studio based in Naarm
